@@ -599,7 +599,7 @@ a:focus-visible, button:focus-visible {
   gap: 40px;
   padding-bottom: 48px;
 }
-.footer-logo { height: 56px; width: auto; margin-bottom: 16px; }
+.footer-logo { height: 64px; width: auto; margin-bottom: 16px; }
 .footer-tag { font-style: italic; max-width: 320px; margin-bottom: 22px; color: rgba(242,238,225,0.72); }
 .footer-col h3 { color: var(--gold); font-size: 1.1rem; margin-bottom: 16px; }
 .footer-contact { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }

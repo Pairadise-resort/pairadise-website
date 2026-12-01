@@ -78,8 +78,11 @@
       text-decoration: none;
     }
     .brand-logo {
-      height: 40px;
+      height: 52px;
       width: auto;
+    }
+    @media (max-width: 640px) {
+      .brand-logo { height: 42px; }
     }
     .nav-list {
       display: flex;
@@ -310,8 +313,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Pairadise Resort home">
-        <img src="assets/pairadise-logo.png" alt="Pairadise Resort" class="brand-logo" />
-        <span class="brand-name">Pairadise<span class="brand-sub">Resort &middot; Pai</span></span>
+        <img src="assets/pairadise-wordmark.png" alt="Pairadise Resort" class="brand-logo" />
       </a>
 
       <nav class="nav" id="nav" aria-label="Primary">
@@ -423,7 +425,7 @@
     <div class="container footer-inner">
 
       <div class="footer-brand">
-        <img src="assets/pairadise-logo.png" alt="Pairadise Resort" class="footer-logo" />
+        <img src="assets/pairadise-wordmark.png" alt="Pairadise Resort" class="footer-logo" />
         <p class="footer-tag">Peaceful bungalows in Pai, surrounded by water, mountains, and garden calm.</p>
         <a class="btn btn-primary" href="https://wa.me/66838755379" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
       </div>
